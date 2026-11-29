@@ -33,6 +33,7 @@
     yq -i ".general.enable_metrics = env(ENABLE_METRICS)"                  /etc/searxng/settings.yml
     yq -i ".search.safe_search = env(SAFE_SEARCH)"                         /etc/searxng/settings.yml
     yq -i ".server.image_proxy = env(IMAGE_PROXY)"                         /etc/searxng/settings.yml
+    yq -i ".server.limiter = env(LIMITER)"                                 /etc/searxng/settings.yml
     yq -i ".server.public_instance = env(PUBLIC_INSTANCE)"                 /etc/searxng/settings.yml
     yq -i ".ui.default_theme = env(DEFAULT_THEME)"                         /etc/searxng/settings.yml
     yq -i ".ui.query_in_title = env(QUERY_IN_TITLE)"                       /etc/searxng/settings.yml

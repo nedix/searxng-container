@@ -10,6 +10,7 @@
 : ${ENGINES}
 : ${FORMATS}
 : ${IMAGE_PROXY:="true"}
+: ${LIMITER:="true"}
 : ${PLUGINS}
 : ${PREFERENCES_LOCK}
 : ${PUBLIC_INSTANCE:="true"}
@@ -44,6 +45,7 @@ fi
     echo "$ENGINES"                   > /run/searxng-configure/environment/ENGINES
     echo "$FORMATS"                   > /run/searxng-configure/environment/FORMATS
     echo "$IMAGE_PROXY"               > /run/searxng-configure/environment/IMAGE_PROXY
+    echo "$LIMITER"                   > /run/searxng-configure/environment/LIMITER
     echo "$PLUGINS"                   > /run/searxng-configure/environment/PLUGINS
     echo "$PREFERENCES_LOCK"          > /run/searxng-configure/environment/PREFERENCES_LOCK
     echo "$PUBLIC_INSTANCE"           > /run/searxng-configure/environment/PUBLIC_INSTANCE
