@@ -45,6 +45,10 @@ if [ -f /usr/local/searxng/searx/infopage/en/donate.md ]; then
     yq -i ".general.donation_url = true"  /etc/searxng/settings.yml
 fi
 
+if [ ! -f /etc/searxng/limiter.toml ]; then
+    ln -fs /usr/local/searxng/searx/limiter.toml /etc/searxng/limiter.toml
+fi
+
 if [ -n "$AUTOCOMPLETE" ]; then
     yq -i ".search.autocomplete = env(AUTOCOMPLETE)" /etc/searxng/settings.yml
 fi
@@ -117,5 +121,3 @@ if [ -n "$URL_FORMATTING" ]; then
 fi
 
 sed -E "s|: ~$|:|" -i /etc/searxng/settings.yml
-
-ln -fs /usr/local/searxng/searx/limiter.toml /etc/searxng/limiter.toml
